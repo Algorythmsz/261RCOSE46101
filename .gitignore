@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data and checkpoints (download separately). The two small NegBench CSVs are
+# committed as exceptions (the full NegBench Drive bundle is ~5.7 GB but only these
+# ~4 MB of CSV are used here); everything else under data/ stays ignored.
+data/*
+!data/COCO_val_mcq_llama3.1_rephrased.csv
+!data/COCO_val_negated_retrieval_llama3.1_rephrased_affneg_true.csv
+checkpoints/
+results/
+*.pt
+*.pth
+
+# Logs / wandb
+*.log
+wandb/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,17 @@
+# The reproducible environment is pinned in pyproject.toml — `uv sync` is preferred.
+# These pip pins mirror it. For GPU, install a torch build matching your CUDA, e.g.
+#     pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu128
+torch==2.9.1
+open_clip_torch==3.3.0
+numpy==2.2.6
+pandas==3.0.3
+pillow==12.1.0
+tqdm>=4.60
+
+# MLLM judge (eval/mllm_judge.py), for the SimpleNeg column of Table 1 — Qwen3-VL-8B:
+transformers==5.9.0
+accelerate==1.13.0
+
+# Data acquisition (scripts/download_data.sh):
+gdown>=6.0.0
+huggingface_hub>=0.34
