@@ -24,3 +24,6 @@ wandb/
 .idea/
 *.swp
 .DS_Store
+
+# Pretrained adapter shipped for the demo (exception to the *.pt rule above)
+!pretrained/nero_lam0.75.pt
